@@ -606,7 +606,7 @@ def get_current_time():
     return now.strftime("The current date and time is %A, %B %d, %Y at %I:%M %p.")
 
 # Tried in order until one works; the winning combination is remembered.
-SEARCH_MODEL_CANDIDATES = ["gpt-5-mini", "gpt-5", "gpt-4.1-mini", "gpt-4o-mini"]
+SEARCH_MODEL_CANDIDATES = ["gpt-6.1-terra", "gpt-6.2-sol", "gpt-4.1-mini", "gpt-4o-mini"]
 SEARCH_TOOL_TYPES = ["web_search", "web_search_preview"]
 search_model = None
 search_tool_type = None
